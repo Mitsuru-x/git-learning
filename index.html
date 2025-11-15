@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>chorky's DINER</title>
+    <meta name="description" content="岐阜のハンバーガーショップ【店名】の公式サイト（仮）。メニュー、営業時間、アクセス情報を掲載。" />
+    <meta name="theme-color" content="#111827" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="logo" aria-label="ホームへ">
+          <span class="logo-mark">🍔</span>
+          <span class="logo-text">chorky's DINER</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開閉">≡</button>
+        <nav id="site-nav" class="nav">
+          <a href="#menu">メニュー</a>
+          <a href="#news">お知らせ</a>
+          <a href="#access">アクセス</a>
+          <a href="#hours">営業時間</a>
+          <a href="#contact" class="btn btn-primary btn-sm">予約・問い合わせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>手作り、できたて。<br />岐阜のクラフトバーガー</h1>
+            <p>国産牛100%のパティと毎朝焼き上げるバンズ。香ばしく、ジューシーな一品をどうぞ。</p>
+            <div class="hero-cta">
+              <a href="#menu" class="btn btn-primary">メニューを見る</a>
+              <a href="#access" class="btn btn-ghost">店舗情報</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="burger-illustration"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">私たちについて</h2>
+          <p class="lead">【店名】は、岐阜・【エリア】で愛されるハンバーガーショップです。素材にこだわり、安心して楽しめる一皿を心を込めて提供します。</p>
+        </div>
+      </section>
+
+      <section id="menu" class="section alt">
+        <div class="container">
+          <h2 class="section-title">メニュー</h2>
+          <div class="menu-grid">
+            <article class="card">
+              <h3>クラシックバーガー</h3>
+              <p>パティ、チェダー、レタス、トマト、オニオン、スペシャルソース。</p>
+              <div class="price">¥900</div>
+            </article>
+            <article class="card">
+              <h3>ベーコンチーズバーガー</h3>
+              <p>カリカリベーコンと濃厚チェダーの定番人気。</p>
+              <div class="price">¥1,100</div>
+            </article>
+            <article class="card">
+              <h3>アボカドバーガー</h3>
+              <p>クリーミーなアボカドにレモンのアクセント。</p>
+              <div class="price">¥1,050</div>
+            </article>
+            <article class="card">
+              <h3>キッズバーガーセット</h3>
+              <p>ミニバーガー・ポテト・ドリンク。</p>
+              <div class="price">¥700</div>
+            </article>
+          </div>
+          <p class="note">価格・内容は一例（仮）です。実際のメニューに差し替えます。</p>
+        </div>
+      </section>
+
+      <section id="news" class="section">
+        <div class="container">
+          <h2 class="section-title">お知らせ</h2>
+          <div class="news-list">
+            <article class="news-item">
+              <time datetime="2025-01-01">2025/01/01</time>
+              <p>新年のご挨拶（サンプル）。</p>
+            </article>
+            <article class="news-item">
+              <time datetime="2024-12-10">2024/12/10</time>
+              <p>季節限定バーガー販売開始（サンプル）。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section alt">
+        <div class="container">
+          <h2 class="section-title">ギャラリー</h2>
+          <div class="gallery-grid">
+            <div class="ph" aria-label="写真のプレースホルダー"></div>
+            <div class="ph"></div>
+            <div class="ph"></div>
+            <div class="ph"></div>
+            <div class="ph"></div>
+            <div class="ph"></div>
+          </div>
+          <p class="note">実際の写真に差し替え可能です（`assets/images/` を追加）。</p>
+        </div>
+      </section>
+
+      <section id="access" class="section">
+        <div class="container access">
+          <div>
+            <h2 class="section-title">アクセス</h2>
+            <dl class="info">
+              <dt>店名</dt><dd>【店名】Burger</dd>
+              <dt>住所</dt><dd>〒【郵便番号】 岐阜県【市区町村】【番地】</dd>
+              <dt>最寄り駅</dt><dd>【駅名】より徒歩【分】分</dd>
+              <dt>電話</dt><dd><a href="tel:0000000000">000-0000-0000</a></dd>
+              <dt>支払い</dt><dd>現金 / クレカ / 電子マネー</dd>
+              <dt>席数</dt><dd>【席数】席</dd>
+            </dl>
+            <div class="btn-row">
+              <a class="btn btn-primary" id="map-link" href="#">Googleマップで開く</a>
+            </div>
+          </div>
+          <div class="map">
+            <div class="map-ph">地図（住所確定後に埋め込み可）</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hours" class="section alt">
+        <div class="container">
+          <h2 class="section-title">営業時間</h2>
+          <div class="hours">
+            <div><span>月</span><span>11:00 - 20:00</span></div>
+            <div><span>火</span><span>11:00 - 20:00</span></div>
+            <div><span>水</span><span>定休日</span></div>
+            <div><span>木</span><span>11:00 - 20:00</span></div>
+            <div><span>金</span><span>11:00 - 21:00</span></div>
+            <div><span>土</span><span>10:00 - 21:00</span></div>
+            <div><span>日</span><span>10:00 - 20:00</span></div>
+          </div>
+          <p class="note">実際の営業時間に合わせて調整します。</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section cta">
+        <div class="container cta-inner">
+          <h2>ご予約・お問い合わせ</h2>
+          <p>お電話、各種SNSのDMにて承ります。団体・貸切もお気軽にご相談ください。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="tel:0000000000">電話する</a>
+            <a class="btn btn-ghost" href="#" aria-disabled="true">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> 【店名】Burger</small>
+        <nav class="footer-nav">
+          <a href="#top">トップ</a>
+          <a href="#menu">メニュー</a>
+          <a href="#access">アクセス</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+  </html>
